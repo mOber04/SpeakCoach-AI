@@ -31,3 +31,6 @@
 git clone [https://github.com/your-username/echosync-ai.git](https://github.com/your-username/echosync-ai.git)
 cd echosync-ai
 npm install
+
+<img width="1007" height="871" alt="image" src="https://github.com/user-attachments/assets/d949d6c1-4948-416a-97ee-339377db4cf1" />
+
