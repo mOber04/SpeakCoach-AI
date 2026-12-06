@@ -31,3 +31,6 @@
 git clone [https://github.com/your-username/echosync-ai.git](https://github.com/your-username/echosync-ai.git)
 cd echosync-ai
 npm install
+
+<img width="960" height="880" alt="SpeakCoach-AI practice session screen" src="https://github.com/user-attachments/assets/a7490cbe-4044-4381-8610-8066f87203cd" />
+
